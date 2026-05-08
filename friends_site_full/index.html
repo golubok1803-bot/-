@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>пёс, лесбиянка, почётный геолог и прочие...</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="page">
+    <div class="wood-bg"></div>
+    <div class="moving-layer">
+      <span class="float f1">✦</span>
+      <span class="float f2">♡</span>
+      <span class="float f3">★</span>
+      <span class="float f4">↝</span>
+      <span class="float f5">✺</span>
+      <span class="float f6">♡</span>
+      <svg class="dashes" viewBox="0 0 1600 1400" preserveAspectRatio="none">
+        <path d="M80 320 C240 190 390 390 570 260 S840 180 980 360 S1260 520 1510 280" />
+        <path class="orange-line" d="M60 870 C290 730 390 1030 610 920 S930 760 1110 980 S1360 1130 1540 870" />
+      </svg>
+    </div>
+
+    <section class="content">
+      <header class="site-header">
+        <div class="pin pin-left"></div>
+        <div class="pin pin-right"></div>
+        <h1>пёс, лесбиянка, почётный геолог и прочие...</h1>
+        <p>деревянная стена воспоминаний, свободного времени и мест, куда хочется поехать вместе.</p>
+      </header>
+
+      <section class="top-grid">
+        <div class="left-column">
+          <section class="wall-note">
+            <label for="wallText">✎ можно писать прямо на деревянном фоне</label>
+            <textarea id="wallText">пиши прямо на стене: идеи, шутки, планы, напоминания...</textarea>
+          </section>
+
+          <section class="forms-grid">
+            <form class="notebook" id="freeForm">
+              <div class="rings"></div>
+              <h2>Моё свободное время</h2>
+              <p>Когда ты свободен? Пиши сюда.</p>
+              <input id="nameFree" placeholder="Твоё имя" required />
+              <input id="timeFree" placeholder="Когда? Например: 12 мая с 18:00" required />
+              <textarea id="commentFree" placeholder="Комментарий: где удобно, сколько есть времени, кого зовём..."></textarea>
+              <button type="submit" class="btn orange">+ Опубликовать</button>
+            </form>
+
+            <form class="notebook" id="placeForm">
+              <div class="rings"></div>
+              <h2>Куда поедем?</h2>
+              <p>Места, события, идеи и маршруты.</p>
+              <input id="placeName" placeholder="Название места или события" required />
+              <input id="placeDate" placeholder="Дата, если есть" />
+              <textarea id="placeComment" placeholder="Почему туда? Что взять? Как добраться?"></textarea>
+              <button type="submit" class="btn gray">+ Добавить</button>
+            </form>
+          </section>
+
+          <section class="stats">
+            <div class="sticky orange-light"><strong id="photoCount">0</strong><span>фоток на стене</span></div>
+            <div class="sticky gray-light"><strong id="freeCount">0</strong><span>свободных окон</span></div>
+            <div class="sticky orange-mid"><strong id="ideaCount">0</strong><span>идей для поездок</span></div>
+          </section>
+        </div>
+
+        <aside class="attach-panel">
+          <h2>📌 прикрепить фото ниже</h2>
+          <p>Выбери фото из папки, напиши название — новая карточка появится в бесконечной стене ниже.</p>
+          <form id="photoForm">
+            <select id="photoSelect"></select>
+            <input id="photoTitle" placeholder="Название для свободной строки на полароиде" />
+            <button type="submit" class="btn orange full">📍 Прикрепить</button>
+          </form>
+        </aside>
+      </section>
+
+      <section class="photo-wall">
+        <div class="section-head">
+          <div>
+            <p>бесконечная стена</p>
+            <h2>Фотографии друзей</h2>
+          </div>
+          <span>Наведи курсор на полароид: фото увеличится и подсветится.</span>
+        </div>
+        <div class="polaroid-grid" id="polaroidGrid"></div>
+      </section>
+
+      <section class="feed-section">
+        <div class="feed-head">
+          <h2>Лента событий <span>♡</span></h2>
+          <p>последние записи друзей</p>
+        </div>
+        <div class="feed" id="feed"></div>
+      </section>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
